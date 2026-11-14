@@ -13,7 +13,7 @@ I design, build and document office network security: firewalls and access contr
 | [soc-lab-dashboard](https://github.com/monica-p50/soc-lab-dashboard) | Office network and endpoint monitoring dashboard built on Wazuh alerts from a MikroTik router and Windows PCs | Wazuh, Sysmon, Node.js, SQLite |
 | [home-vpn-wireguard-mikrotik](https://github.com/monica-p50/home-vpn-wireguard-mikrotik) | Home VPN for a small office with admin-only LAN access, firewall rules and a monitoring tunnel | WireGuard, RouterOS |
 | [office-network-access-control-mikrotik](https://github.com/monica-p50/office-network-access-control-mikrotik) | Hotspot login, company-PC bypass bindings, DHCP/DNS, firewall, NAT and two-line failover | MikroTik hEX, RouterOS 7 |
-| [network-vulnerability-assessment-nmap](https://github.com/monica-p50/network-vulnerability-assessment-nmap) | Vulnerability assessment of a 20+ host network with a prioritised remediation plan | Nmap, Kali Linux |
+| [network-vulnerability-assessment-nmap](https://github.com/monica-p50/network-vulnerability-assessment-nmap) | Vulnerability assessment and exploitation of a Metasploitable2/Windows 7 lab, 14 findings with CVSS severity | Nmap, Metasploit, Kali Linux |
 | [embedded-disaster-response-system](https://github.com/monica-p50/embedded-disaster-response-system) | ESP32 early warning for fire, flood, landslide and earthquake with GPS, voice alert and phone notifications | ESP32, Blynk, Arduino |
 
 ## Skills
