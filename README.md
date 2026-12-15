@@ -10,6 +10,7 @@ I design, build and document office network security: firewalls and access contr
 
 | Project | What it is | Tech |
 | --- | --- | --- |
+| [office-cctv-web-viewer](https://github.com/monica-p50/office-cctv-web-viewer) | Self-hosted CCTV web viewer: live WebRTC view, VPS recording with automatic cleanup, role-based camera access over WireGuard | Node.js, go2rtc, ffmpeg, WireGuard, nginx |
 | [soc-lab-dashboard](https://github.com/monica-p50/soc-lab-dashboard) | Office network and endpoint monitoring dashboard built on Wazuh alerts from a MikroTik router and Windows PCs | Wazuh, Sysmon, Node.js, SQLite |
 | [home-vpn-wireguard-mikrotik](https://github.com/monica-p50/home-vpn-wireguard-mikrotik) | Home VPN for a small office with admin-only LAN access, firewall rules and a monitoring tunnel | WireGuard, RouterOS |
 | [office-network-access-control-mikrotik](https://github.com/monica-p50/office-network-access-control-mikrotik) | Hotspot login, company-PC bypass bindings, DHCP/DNS, firewall, NAT and two-line failover | MikroTik hEX, RouterOS 7 |
