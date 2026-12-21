@@ -1,6 +1,6 @@
 # Hi, I'm Monica P
 
-**Network Security Engineer | Cyber Security** - Nagercoil, India
+**Network Security Engineer | Cyber Security** 
 
 I design, build and document office network security: firewalls and access control on MikroTik, remote-access VPNs, and log monitoring with Wazuh and Sysmon. CPT certified (RedTeam Academy, 2026).
 
